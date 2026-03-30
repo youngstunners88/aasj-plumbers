@@ -1,0 +1,21 @@
+{
+  "businessName": "Aasj Plumbers",
+  "category": "plumbing",
+  "location": "South Africa",
+  "services": [
+    "Emergency Repairs",
+    "Leak Detection",
+    "Pipe Installation",
+    "Drain Cleaning",
+    "Geyser Services"
+  ],
+  "brandColors": {
+    "primary": "#0E4C92",
+    "secondary": "#5DADE2",
+    "accent": "#E74C3C",
+    "dark": "#073666",
+    "light": "#EBF5FB"
+  },
+  "tagline": "Your Pipes, Our Priority",
+  "researchDate": "2026-03-30T17:09:54.404Z"
+}

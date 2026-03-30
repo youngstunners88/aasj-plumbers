@@ -1,0 +1,26 @@
+{
+  "colors": {
+    "primary": "#0E4C92",
+    "secondary": "#5DADE2",
+    "accent": "#E74C3C",
+    "dark": "#073666",
+    "light": "#EBF5FB"
+  },
+  "fonts": {
+    "heading": "Montserrat",
+    "body": "Open Sans"
+  },
+  "layout": "hero-services-contact",
+  "components": [
+    "hero",
+    "services",
+    "about",
+    "contact",
+    "footer"
+  ],
+  "images": [
+    "Professional plumber in uniform fixing pipe, modern kitchen, #0E4C92 accent lighting",
+    "Emergency plumbing service van, branded with Aasj Plumbers, city background",
+    "High-tech leak detection equipment, professional setting, #0E4C92 highlights"
+  ]
+}
